@@ -1,0 +1,365 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #fff;
+  color: #111;
+  line-height: 1.75;
+  font-size: 15px;
+}
+
+/* ── Navigation ─────────────────────────────────────── */
+nav {
+  border-bottom: 1px solid #ddd;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+nav a {
+  display: block;
+  padding: 16px 16px;
+  color: #666;
+  text-decoration: none;
+  font-size: 14px;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+
+nav a:hover {
+  color: #111;
+}
+
+nav a.active {
+  color: #1a6fba;
+  border-bottom-color: #1a6fba;
+}
+
+/* ── Content ─────────────────────────────────────────── */
+.content {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 48px 20px 80px;
+}
+
+/* ── Page intro (index hero replacement) ─────────────── */
+.intro {
+  margin-bottom: 40px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid #eee;
+}
+
+.intro h1 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 4px;
+}
+
+.intro .role {
+  color: #1a6fba;
+  font-size: 1rem;
+}
+
+.intro .loc {
+  color: #888;
+  font-size: 0.9rem;
+  margin-top: 2px;
+}
+
+.intro-links {
+  margin-top: 16px;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.intro-links a {
+  color: #1a6fba;
+  text-decoration: none;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #b8d4f0;
+}
+
+.intro-links a:hover {
+  border-bottom-color: #1a6fba;
+}
+
+/* ── Section label ───────────────────────────────────── */
+.section-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: #bbb;
+  margin-top: 40px;
+  margin-bottom: 16px;
+}
+
+/* ── Blurb ───────────────────────────────────────────── */
+.blurb {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.8;
+}
+
+.blurb p + p {
+  margin-top: 12px;
+}
+
+/* ── Education ───────────────────────────────────────── */
+.edu-item {
+  margin-bottom: 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.edu-item:last-child {
+  border-bottom: none;
+}
+
+.edu-item h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #111;
+}
+
+.edu-item .degree {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.edu-item .years {
+  font-size: 0.85rem;
+  color: #1a6fba;
+  margin-top: 2px;
+}
+
+.edu-item .note {
+  font-size: 0.85rem;
+  color: #999;
+}
+
+/* ── Skills ──────────────────────────────────────────── */
+.skill-row {
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.skill-row strong {
+  color: #111;
+}
+
+/* ── Tags ────────────────────────────────────────────── */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.tag {
+  background: #f0f5ff;
+  color: #1a6fba;
+  padding: 3px 11px;
+  border-radius: 3px;
+  font-size: 0.81rem;
+}
+
+/* ── Awards ──────────────────────────────────────────── */
+.award-item {
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.9rem;
+}
+
+.award-item:last-child {
+  border-bottom: none;
+}
+
+.award-item .award-title {
+  font-weight: 600;
+  color: #111;
+}
+
+.award-item .award-detail {
+  color: #666;
+  margin-top: 2px;
+  font-size: 0.87rem;
+}
+
+/* ── Publications ────────────────────────────────────── */
+.pub-item {
+  font-size: 0.9rem;
+  color: #333;
+  line-height: 1.65;
+  margin-bottom: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.pub-item:last-child {
+  border-bottom: none;
+}
+
+.pub-item .num {
+  color: #1a6fba;
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+.pub-item em {
+  font-style: italic;
+  color: #111;
+}
+
+/* ── Jobs (experience) ───────────────────────────────── */
+.job {
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.job:last-child {
+  border-bottom: none;
+}
+
+.job .org {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.job .role {
+  font-size: 0.9rem;
+  color: #1a6fba;
+  margin-top: 2px;
+}
+
+.job .period {
+  font-size: 0.84rem;
+  color: #999;
+  margin-top: 2px;
+  margin-bottom: 10px;
+}
+
+.job ul {
+  padding-left: 18px;
+}
+
+.job ul li {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 6px;
+  line-height: 1.6;
+}
+
+.job ul li strong {
+  color: #111;
+}
+
+/* ── Leadership items ────────────────────────────────── */
+.lead-item {
+  margin-bottom: 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.lead-item:last-child {
+  border-bottom: none;
+}
+
+.lead-item h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #111;
+}
+
+.lead-item .meta {
+  font-size: 0.85rem;
+  color: #999;
+  margin-bottom: 6px;
+}
+
+.lead-item p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ── Interest items ──────────────────────────────────── */
+.interest-item {
+  margin-bottom: 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.interest-item:last-child {
+  border-bottom: none;
+}
+
+.interest-item h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 4px;
+}
+
+.interest-item p {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.65;
+}
+
+/* ── Contact line ────────────────────────────────────── */
+.contact-line {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 2;
+}
+
+.contact-line a {
+  color: #1a6fba;
+  text-decoration: none;
+}
+
+.contact-line a:hover {
+  text-decoration: underline;
+}
+
+/* ── Footer ──────────────────────────────────────────── */
+footer {
+  border-top: 1px solid #eee;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.84rem;
+  color: #bbb;
+}
+
+footer a {
+  color: #1a6fba;
+  text-decoration: none;
+}
+
+/* ── Responsive ──────────────────────────────────────── */
+@media (max-width: 600px) {
+  nav a {
+    padding: 12px 12px;
+    font-size: 13px;
+  }
+
+  .intro h1 {
+    font-size: 1.5rem;
+  }
+}
